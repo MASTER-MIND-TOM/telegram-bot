@@ -1,0 +1,19 @@
+{
+  "name": "mmt-telegram-bot",
+  "version": "2.0.0",
+  "description": "MMT™ Multi Tool Premium Telegram Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0",
+    "jsdom": "^24.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
